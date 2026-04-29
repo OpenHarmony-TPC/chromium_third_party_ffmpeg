@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "FFmpeg",
+        "License": "LGPL-2.1-or-later",
+        "License File": "LICENSE.md",
+        "Version Number": "e18f48eba6b367ac68b9c477ae6cbe224e36b031",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/chromium/third_party/ffmpeg.git@e18f48eba6b367ac68b9c477ae6cbe224e36b031",
+        "Description": "多媒体框架，提供音视频录制、转换和流媒体功能"
+    }
+]
